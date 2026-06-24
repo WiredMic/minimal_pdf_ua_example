@@ -1,0 +1,18 @@
+#+title: Minimal PDF UA example
+
+A Universal Access PDF is a way to overlay a structure on top of a PDF to make it easier for text to speech engines to communicate the content.
+
+A tagged PDF can also make it easier to only get the content and not the header and footer.
+
+* Run
+This repo has a Nix Flake in it. To build the PDF run:
+
+#+begin_src shell
+nix build
+#+end_src
+
+The content will then be in ~./result~.
+
+Otherwise the requirements are
+- Typst
+- pdfminer.six
