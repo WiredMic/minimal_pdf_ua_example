@@ -1,0 +1,6 @@
+.envrc
+result
+*.pdf
+.direnv/
+
+
